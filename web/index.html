@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="description" content="Fruti Sumas: aprende a sumar con Manzana Mágica y Plátano Sabio.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#4CAF50">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Fruti Sumas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #FFF8E1;
+      overscroll-behavior: none;
+    }
+    body { overflow: hidden; }
+    #loading {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      gap: 14px;
+      color: #3E2723;
+      font: 700 18px system-ui, sans-serif;
+      text-align: center;
+      background: #FFF8E1;
+    }
+    #loading .fruit { font-size: 52px; }
+    #loading .bar {
+      width: 160px;
+      height: 7px;
+      border-radius: 99px;
+      background: #DDEEDB;
+      overflow: hidden;
+    }
+    #loading .bar::after {
+      content: "";
+      display: block;
+      width: 45%;
+      height: 100%;
+      border-radius: inherit;
+      background: #4CAF50;
+      animation: load 1.2s ease-in-out infinite alternate;
+    }
+    @keyframes load { to { transform: translateX(125%); } }
+  </style>
+</head>
+<body>
+  <div id="loading" aria-label="Cargando Fruti Sumas">
+    <div class="fruit">🍎 🍌</div>
+    <div>¡Preparando la aventura!</div>
+    <div class="bar"></div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var loading = document.getElementById('loading');
+      if (loading) loading.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

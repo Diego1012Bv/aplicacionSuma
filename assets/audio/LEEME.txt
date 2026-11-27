@@ -1,0 +1,7 @@
+Música de fondo incluida: musica_fondo.mp3.
+Es una pista instrumental original, suave y alegre, creada para Fruti Sumas.
+Dura aproximadamente 49 segundos y se reproduce en bucle a volumen inicial bajo (20%).
+La música continúa entre las pantallas y se pausa durante el video final, que es silencioso.
+
+Los efectos breves (sfx_boton.mp3, sfx_acierto.mp3 y sfx_intentar.mp3) son opcionales.
+La app no utiliza voces, TTS ni narración automática.

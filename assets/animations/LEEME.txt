@@ -1,0 +1,2 @@
+Las animaciones de Manzana Mágica y Plátano Sabio se implementan con widgets y AnimationController de Flutter.
+No se necesita un paquete externo de animación para esta versión.

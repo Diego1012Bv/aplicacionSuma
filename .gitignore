@@ -1,0 +1,14 @@
+@'
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+android/local.properties
+android/key.properties
+*.iml
+.DS_Store
+'@ | Set-Content -Path .gitignore -Encoding utf8
